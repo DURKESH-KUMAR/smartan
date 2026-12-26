@@ -1,26 +1,41 @@
-# Smartan
+# Smartan: Keypoint Animation Viewer
 
-This Unity-based project, **Smartan**, allows a rigged 3D character to be animated at runtime using motion data stored in a CSV file. By passing animation frames directly via CSV, this system skips traditional animation clips and enables real‑time, data‑driven motion visualization.
+> A browser viewer that plays human motion from a CSV file of body keypoints, using Three.js.
 
-> 🔗 GitHub Repository: https://github.com/DURKESH‑KUMAR/smartan.git
+Load a CSV of pose keypoints and watch the movement in a 3D gym scene. It runs entirely in the browser.
 
----
+**Live demo:** https://durkesh-kumar.github.io/smartan/
 
-## 🚀 Overview
+## Features
 
-Smartan enables animation playback in Unity by reading structured motion data (e.g. joint rotations or positions per frame) directly from a CSV file. This approach supports:
+- Load any compatible CSV from your computer
+- Play, pause and reset
+- Speed and frame sliders
+- Orbit the camera with the mouse
 
-- Data-driven animation from any CSV source
-- AI-generated, mocap, or procedural motion data
-- Research, visualization, or game interaction without prebuilt clip assets
+## Files
 
----
+- `index.html` - the viewer
+- `smartan3.html` - enhanced gym character version
+- `csv data mapping/` - sample keypoint files, including jumping jacks
 
-## 🧰 Built With
+## Getting started
 
-- **Unity Engine** (suggested version: 2021.3 LTS or later)  
-- **C# scripting**, including a `CSVAnimator` component  
-- **CSV format** as external motion input  
-- **Rigged 3D character** (humanoid or custom skeleton)  
+```bash
+git clone https://github.com/DURKESH-KUMAR/smartan.git
+cd smartan
+```
 
----
+1. Open `index.html` in a browser. An internet connection is needed because the libraries load from a CDN.
+2. Click **Load CSV File** and choose a file from `csv data mapping`.
+3. Click **Play Animation**.
+
+## Related projects
+
+- [Smartan Flutter Project](https://github.com/DURKESH-KUMAR/Smartan-Flutter-Project) - this viewer as a mobile app
+- [Smartan Unity](https://github.com/DURKESH-KUMAR/Smartan-Unity) - the same idea in Unity
+- [Smartan ThreeJS](https://github.com/DURKESH-KUMAR/Smartan-ThreeJS-WebGL-Blender) - Blender model in Three.js
+
+## Author
+
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
